@@ -1,0 +1,17 @@
+{
+  "name": "fin-breakeven-cvp-sensitivity",
+  "displayName": "Phân tích Điểm hòa vốn (Break-Even) và độ nhạy giá-sản lượng-chi phí",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/fin-breakeven-cvp-sensitivity",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Phân tích Điểm hòa vốn (Break-Even) và độ nhạy giá-sản lượng-chi phí - Tính toán điểm hòa vốn (Break-Even Point) theo sản lượng và doanh thu cho doanh nghiệp | AI Skill Tài chính DN",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Áp dụng skill fin-breakeven-cvp-sensitivity cho nghiệp vụ hiện tại",
+    "Kiểm tra dữ liệu đầu vào và checklist nghiệm thu cho fin-breakeven-cvp-sensitivity"
+  ]
+}
